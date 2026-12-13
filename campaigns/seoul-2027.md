@@ -4,7 +4,7 @@ slug: seoul-2027
 race_date: 2027-03-21
 distance: 42.195 km
 status: active
-current_week: 5
+current_week: 7
 weeks: 20
 summary: Road to Seoul · 4:15–4:30 aspiration · consistent running, lean strength and survival Korean.
 note: 2026 天津已完赛（官方 4:45:16）；2027 首尔已报名。晨跑 + 午间力量 + 每天少量韩语。
@@ -18,28 +18,27 @@ Nov 2, 2026 – Mar 21, 2027 · Running + Strength + Korean
 
 **Two connected tracks:** 早晨跑步、午间精瘦塑形力量、每天15–25分钟韩语。春节降载是计划的一部分，不需要补课。
 
-## This Week · W5 Base, Consistency + Korean 1
+## This Week · W7 Base, Balance + Consistency
 
-**Nov 30 – Dec 6, 2026 · Base rebuild · 11–14 km conditional (3 Easy runs).** 不补前两周漏掉的训练，不追原路线图26–34 km。
+**Dec 14 – Dec 20, 2026 · Base rebuild · 11–14 km conditional; 13–15 km only without weekend ball sports and with good recovery.** 先恢复三次短易跑的规律，不增加单次长跑距离，不补课。
 
-**本周成功标准：** 恢复三次轻松晨跑的规律，午间完成一次轻量全身力量、另一次可选肩背核心训练；世宗学堂 Introduction 已完成，本周开启 Korean 1。
+**本周成功标准：** 周一主动恢复，周二/周四安排两次轻松晨跑，周末按整体负荷选择长跑；午间一次全身力量优先、另一次可选；Korean 1 至少三次20分钟。
 
 | Day | Morning · Run / recovery | Lunch · Strength / mobility | Korean · 15–25 min |
 | --- | --- | --- | --- |
-| Mon 11/30 | Rest；周日羽毛球后恢复，轻松走动 | 5–10 min 足踝轻活动，可跳过 | Introduction 回顾，记录易混音 |
-| Tue 12/1 | Easy 3 km；无痛、恢复良好时执行 | Rest | 开始 King Sejong Institute Korean 1 |
-| Wed 12/2 | Rest / 散步 | Strength A 25 min；轻负重，每动作1–2组，保留3–4次余力 | 第一课学习与跟读 |
-| Thu 12/3 | Easy 3–4 km；能完整交谈，RPE 2–4 | Rest | 第一课练习，先回忆再看答案 |
-| Fri 12/4 | Rest | 可选 Strength B 20 min；肩背核心优先，腿部不练到酸痛 | 复习，尝试简单表达 |
-| Sat 12/5 | Rest / 散步；若有球类活动则不叠加跑步 | Rest | 继续 Korean 1 主课程 |
-| Sun 12/6 | Easy 5–7 km；仅在无痛且恢复良好时执行 | 恢复，观察次日反应 | 课程复盘，独立说一句表达、读3–5个词 |
+| Mon 12/14 | Rest；周末累积负荷后主动恢复 | 轻足踝活动5–10 min，或休息 | 可选复习15 min |
+| Tue 12/15 | Easy 3 km；无痛且疲劳明显缓解才跑 | Rest | Korean 1 · 20 min |
+| Wed 12/16 | Rest / 散步 | Strength A 20–25 min；轻负重，腿部无痛才练 | 可选课程复习15 min |
+| Thu 12/17 | Easy 3–4 km；能完整交谈 | Rest | Korean 1 · 20 min |
+| Fri 12/18 | Rest；有球类活动则减轻其他负荷 | 可选 Strength B 15–20 min，肩背核心优先 | 可选跟读15 min |
+| Sat 12/19 | Rest / 轻量球类；避免深夜高强度叠加 | Rest | 个人视频补充发音15 min（可选） |
+| Sun 12/20 | Easy 5–7 km；无球类且恢复充分可7–8 km；高强度打球后优先休息 | 恢复，复盘跑后反应 | Korean 1 · 20 min |
 
-- **Running：** 3 + 3–4 + 5–7 km = 11–14 km，仅在近期持续跑步、睡眠与跑后反应良好时执行。若近期跑量很少、睡眠明显不足或腿部不适，降至6–9 km或休息；错过的训练不补。无 Tempo / Interval / MP 测试。
-- **Strength A / B：** 沿用 Reference 动作体系，A 优先轻深蹲/髋铰链、推、拉与核心（每项1–2组）；B 可选下拉、侧平举、核心、无痛时臀桥和单腿平衡。每组保留3–4次余力，不追负重，不让酸痛影响周末跑。
-- **Weekend sports：** 羽毛球、足球都计入总负荷，不能折算跑量。若周末有较长球类运动，缩短或取消周日跑步，不把长跑与球类硬叠加。
-- **Recovery gate：** 足踝、小腿、股四头肌及腰臀的跑后反应尚未确认；若疼痛持续或加重、跑姿改变、异常疲劳，则停跑或减量，必要时专业评估。睡眠优先于补课。
-- **Korean：** [Online King Sejong Institute · Korean 1](https://www.iksi.or.kr/lms/main/curriculum.do) 为主，每天15–25 min（5 min回顾、10 min新课、5–10 min练习）；个人40音视频仅用于易混音复习。Introduction 完成不等于已掌握所有发音，不要求赶完固定课数。
-- **Sunday review：** 记录实际训练与韩语课次、能独立读出的词和表达；身体感受决定W6是否加量。4:15–4:30仍是待验证方向，未来路线图不自动兑现。
+- **Running：** 周二3 + 周四3–4 + 周日5–7 km，合计11–14 km为保守条件计划；周末无球类且无痛、睡眠与恢复好时，周日可7–8 km，合计13–15 km。周六较高强度打球后周日缩至0–5 km或休息；不补跑量，不安排Tempo/Interval/MP测试。
+- **Strength：** A 以推、拉、核心及无痛时的轻深蹲/髋铰链为主，每项1–2组，保留3–4次余力；B仅可选肩背、核心与轻稳定性练习。不要练出影响跑步的酸痛。
+- **Recovery：** 低强度球类也有额外负荷；跑步和长距离散步分开记录，运动时段不等于连续运动时间。周一不强行晨跑，睡眠不足、持续疲劳或局部疼痛时优先休息；疼痛加重或影响步态则停跑，必要时专业评估。
+- **Korean：** [Online King Sejong Institute · Korean 1](https://www.iksi.or.kr/lms/main/curriculum.do) 为主，至少3次20分钟，恢复习惯后可增加至5天；视频仅补充发音。Introduction已完成，不预设当前Korean 1具体课次。
+- **Sunday review：** 核对实际训练、球类负荷、力量、韩语学习与身体反应；W8/W9只在规律训练和恢复良好时再加量。4:15–4:30仍是愿景，不是训练配速或保证。
 
 ## 20-Week Roadmap
 
@@ -50,12 +49,12 @@ Nov 2, 2026 – Mar 21, 2027 · Running + Strength + Korean
 | W1 | 2026-11-02–2026-11-08 | Recovery | 0–8 | — | 韩文元音 ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ | 赛后恢复；可0km，不做强度 |
 | W2 | 2026-11-09–2026-11-15 | Return | 8–16 | 5–8 | 基本辅音 ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ | 按疼痛和疲劳恢复2–3次短跑 |
 | W3 | 2026-11-16–2026-11-22 | Base · reviewed | 13–16 (+2–3 optional) | 7–8 | 40音自主拼读 | 实际13.81 km / 2次，最长10.03 km；见复盘 |
-| W4 | 2026-11-23–2026-11-29 | Base · reviewed | 12–16 (adjusted) | 5–7 | Introduction 已完成 | 周六跑步、周日羽毛球2h；实际跑量未知 |
-| W5 | 2026-11-30–2026-12-06 | Base · adjusted | 11–14 (conditional) | 5–7 | Korean 1 · start | 3次Easy；轻Strength A / 可选B；不追原26–34 km |
-| W6 | 2026-12-07–2026-12-13 | Base | 30–38 | 16 | 问候、感谢、基本礼貌 | 第一轮稳定性检查 |
-| W7 | 2026-12-14–2026-12-20 | Recovery | 24–30 | 12 | 地铁、车站、换乘 | 主动减量，不补课 |
-| W8 | 2026-12-21–2026-12-27 | Base | 32–40 | 18 | 入口、出口、左与右 | 第一次18km补给尝试 |
-| W9 | 2026-12-28–2027-01-03 | Endurance | 34–42 | 20 | 餐厅、食物、点餐 | 长跑后恢复优先 |
+| W4 | 2026-11-23–2026-11-29 | Base · reviewed | 12–16 (adjusted) | 5–7 | Introduction 已完成 | 已同步6.225 km / 1次；另有羽毛球2h |
+| W5 | 2026-11-30–2026-12-06 | Base · reviewed | 11–14 (conditional) | 5–7 | Korean 1 · planned | 实际8.894 km / 2次；另有羽毛球及午间力量 |
+| W6 | 2026-12-07–2026-12-13 | Base · reviewed | 12–15 (conditional) | 6–7 | Korean 1 · paused | 约11.90 km / 2次；球类5h；午间力量/韩语未做 |
+| W7 | 2026-12-14–2026-12-20 | Base · adjusted | 11–14 (up to 15 if recovered) | 5–7 (up to 8) | Korean 1 · restart | 3次Easy；1次力量＋可选B；韩语3次 |
+| W8 | 2026-12-21–2026-12-27 | Base · reassess | 按W7实际 | 按恢复 | 入口、出口、左与右 | 规律无痛才小幅增加，不强行18 km |
+| W9 | 2026-12-28–2027-01-03 | Base · checkpoint | 按W7–W8实际 | 按恢复 | 餐厅、食物、点餐 | 重估1月耐力计划及全马准备程度 |
 | W10 | 2027-01-04–2027-01-10 | Build | 38–45 | 22 | 早餐与饮水表达 | 轻量节奏段仅在恢复充分时 |
 | W11 | 2027-01-11–2027-01-17 | Recovery | 30–36 | 16 | 购物与支付 | 减量，检查疲劳和睡眠 |
 | W12 | 2027-01-18–2027-01-24 | Build | 40–46 | 24 | 报名、确认、号码布 | 计划长跑补给及第二天反应 |
@@ -84,7 +83,7 @@ Nov 2, 2026 – Mar 21, 2027 · Running + Strength + Korean
 
 **春节缓冲：** 2027-02-06是春节。W14（2/1–2/7）和W15（2/8–2/14）为弹性周，家庭与出行优先；允许缩减到短跑和简化力量。W16依实际完成量恢复，W17只在有连续训练基础时尝试专项长跑。春节假期具体放假安排以正式通知和家庭行程为准。
 
-**三个目标校准点：** W8检查规律执行与18km恢复情况；W12–13根据10km/半马测试、近6周训练与恢复评估4:30可行性；W17根据最后关键长跑、补给与后程疲劳决定是否挑战4:15。任何节点都允许把成绩目标调保守。
+**目标校准（W6复盘后）：** W7–W9重建规律，12月底按实际跑量、无痛训练与恢复重新制定1月计划。W10以后表内原跑量仅为待重估的参考，不作为承诺或追赶目标。W12–13与W17依据实际耐力及恢复重新评估全马准备程度和成绩愿景；不具备安全准备基础时，调整比赛目标或参赛安排。
 
 ### W1 · Original recovery plan (archived, Nov 2–8)
 
@@ -147,6 +146,35 @@ W2原本安排三次Easy（周二3–4km、周四3–4km、周日5–7km），�
 
 上次聊天复盘建议周二3 km、周四4 km、周日5–7 km Easy，周六可选2 km；建议总量约12–16 km，轻量午间力量1次及1次可选稳定性训练；韩语Introduction与独立拼读。该方案为当时建议，不是已执行记录。实际见 Week 4 Review。
 
+### W5 · Adjusted base plan (archived, Nov 30–Dec 6)
+
+**Nov 30 – Dec 6, 2026 · Base rebuild · 11–14 km conditional (3 Easy runs).** 不补前两周漏掉的训练，不追原路线图26–34 km。
+
+**本周成功标准：** 恢复三次轻松晨跑的规律，午间完成一次轻量全身力量、另一次可选肩背核心训练；世宗学堂 Introduction 已完成，本周开启 Korean 1。
+
+| Day | Morning · Run / recovery | Lunch · Strength / mobility | Korean · 15–25 min |
+| --- | --- | --- | --- |
+| Mon 11/30 | Rest；周日羽毛球后恢复，轻松走动 | 5–10 min 足踝轻活动，可跳过 | Introduction 回顾，记录易混音 |
+| Tue 12/1 | Easy 3 km；无痛、恢复良好时执行 | Rest | 开始 King Sejong Institute Korean 1 |
+| Wed 12/2 | Rest / 散步 | Strength A 25 min；轻负重，每动作1–2组，保留3–4次余力 | 第一课学习与跟读 |
+| Thu 12/3 | Easy 3–4 km；能完整交谈，RPE 2–4 | Rest | 第一课练习，先回忆再看答案 |
+| Fri 12/4 | Rest | 可选 Strength B 20 min；肩背核心优先，腿部不练到酸痛 | 复习，尝试简单表达 |
+| Sat 12/5 | Rest / 散步；若有球类活动则不叠加跑步 | Rest | 继续 Korean 1 主课程 |
+| Sun 12/6 | Easy 5–7 km；仅在无痛且恢复良好时执行 | 恢复，观察次日反应 | 课程复盘，独立说一句表达、读3–5个词 |
+
+- **Running：** 3 + 3–4 + 5–7 km = 11–14 km，仅在近期持续跑步、睡眠与跑后反应良好时执行。若近期跑量很少、睡眠明显不足或腿部不适，降至6–9 km或休息；错过的训练不补。无 Tempo / Interval / MP 测试。
+- **Strength A / B：** 沿用 Reference 动作体系，A 优先轻深蹲/髋铰链、推、拉与核心（每项1–2组）；B 可选下拉、侧平举、核心、无痛时臀桥和单腿平衡。每组保留3–4次余力，不追负重，不让酸痛影响周末跑。
+- **Weekend sports：** 羽毛球、足球都计入总负荷，不能折算跑量。若周末有较长球类运动，缩短或取消周日跑步，不把长跑与球类硬叠加。
+- **Recovery gate：** 足踝、小腿、股四头肌及腰臀的跑后反应尚未确认；若疼痛持续或加重、跑姿改变、异常疲劳，则停跑或减量，必要时专业评估。睡眠优先于补课。
+- **Korean：** [Online King Sejong Institute · Korean 1](https://www.iksi.or.kr/lms/main/curriculum.do) 为主，每天15–25 min（5 min回顾、10 min新课、5–10 min练习）；个人40音视频仅用于易混音复习。Introduction 完成不等于已掌握所有发音，不要求赶完固定课数。
+- **Sunday review：** 记录实际训练与韩语课次、能独立读出的词和表达；身体感受决定W6是否加量。4:15–4:30仍是待验证方向，未来路线图不自动兑现。
+
+> 原计划保留供对照，实际见 Week 5 Review。
+
+### W6 · Proposed base plan (archived, Dec 7–13)
+
+当时聊天建议周二3–4 km、周四3–4 km、周日6–7 km Easy，条件性12–15 km；若近期跑步少则6–9 km。周三Strength A、周五可选B；Korean 1每天15–25 min，以5天为目标。此为历史建议，不代表完成。
+
 ## Weekly Reviews
 
 ### Week 1 · Nov 2 – Nov 8, 2026 · Recovery + 40 sounds
@@ -208,7 +236,7 @@ W2原本安排三次Easy（周二3–4km、周四3–4km、周日5–7km），�
 
 **Actual（实际执行）**
 
-- **Running（用户反馈）：** 前两周锻炼稍有缺失，主要是周末跑步；11/28周六早上确认跑步。Health目前Workout覆盖仅到11/22，11/28跑步距离、时长、配速及W4周跑量未知，不能记作0 km或推断只有一次跑步。
+- **Running / Apple Watch（后续补录）：** 11/28周六早上 **6.225 km / 46:02（约7:24/km）**。W4已同步1次跑步；其他未记录跑步仍未知。
 - **Badminton（用户反馈）：** 11/29周日晚上打羽毛球约2小时。无同步独立Workout，不估算跑动距离、能量或强度；计入训练负荷。
 - **Strength：** 实际力量次数、动作与负重未确认。
 - **Korean（用户确认）：** 已完成 **Online King Sejong Institute · Sejong Korean Introduction**；具体完成日期、每周学习分钟数与独立拼读准确率未知。
@@ -218,7 +246,38 @@ W2原本安排三次Easy（周二3–4km、周四3–4km、周日5–7km），�
 
 **Adapt（W5决定）**：→ 恢复规律而非追赶路线图。三次Easy条件性11–14 km，最长5–7 km；1次轻Strength A、1次可选Strength B；球类运动或恢复不佳时缩短或取消跑步。Korean 1作为唯一主课程，每天15–25 min，个人视频仅作补充。
 
-首尔训练正式开始按周记录。**W1–W4 已复盘，W4 跑量仍待同步；后续每周继续区分计划和真实完成，不把缺失当零。**
+### Week 5 · Nov 30 – Dec 6, 2026 · Running, badminton & lunchtime strength
+
+**Plan（原计划）**：11–14 km条件性跑量、3次Easy、最长5–7 km，午间Strength A与可选B，开始Korean 1。
+
+**Actual（实际执行）**
+
+- **Running / Apple Watch：** 2次跑步，合计 **8.894 km / 1:04:01（约7:12/km）**；12/3 **2.379 km / 16:33（6:57/km）**，12/6 **6.515 km / 47:28（7:17/km）**。最长6.515 km，未见独立质量跑记录。
+- **Badminton（用户反馈）：** 11/30轻量约30分钟，12/6晚上约2小时；合计约2.5小时活动时段，非独立Workout。
+- **Strength（用户反馈）：** 工作日午间健身数次，准确次数、动作及负重未确认。
+- **Korean：** Introduction此前已完成；W5学习天数与Korean 1实际进度未知。
+- **Recovery：** 后半周健康记录已补齐；睡眠时长存在波动，恢复仍优先。详细个人健康数据不公开。
+
+**Learn（本周发现）**：跑步频率和周量未达到调整计划，但周末最长跑符合5–7 km目标。羽毛球和力量也计入总负荷；不要用跑量单独评价运动量。
+
+**Adapt（W6当时建议）**：若近期规律跑步且恢复良好，3次Easy共12–15 km，最长6–7 km；实际跑量不足时降至6–9 km。轻Strength A/B与Korean 1逐步恢复，不追原路线图30–38 km。
+
+### Week 6 · Dec 7 – Dec 13, 2026 · Balance running and racket sports
+
+**Plan（原计划）**：聊天中建议3次Easy共12–15 km、最长6–7 km，1次主力量＋1次可选力量，Korean 1约5天；原路线图30–38 km不作为执行目标。
+
+**Actual（实际执行）**
+
+- **Running：** 2次已确认跑步，合计约 **11.90 km**。12/10 Apple Watch **3.027 km / 21:10（7:00/km）**；12/13用户确认 **8.87 km** 户外跑、约1小时活动时段，主观轻松；独立Workout及精确时长、配速尚未同步。未确认专项质量跑。
+- **Racket sports（用户反馈）：** 12/7轻量羽毛球约2小时；12/11轻量网球约1小时；12/12较高强度羽毛球约2小时。合计5小时活动时段，不能折算跑量。12/13跑后另有约5 km家庭散步，单独记录，不计入跑步。
+- **Strength / Korean（用户确认）：** 本周无午间健身、无韩语学习；不是数据缺失。Introduction仍已完成，Korean 1学习节奏待恢复。
+- **Recovery：** 周末多项运动集中，需要主动恢复；8.87 km自觉轻松，但不能据此确认所有局部组织已恢复。详细睡眠、心率、疲劳及疼痛记录不公开。
+
+**Learn（本周发现）**：W6跑量较W5增加约34%，但仍只有2次跑步，周末单次约占75%；球类时段同时翻倍。周末球类、跑步及步行不能忽略恢复窗口。保持运动乐趣的同时，优先建立工作日短跑与力量、韩语的小习惯。
+
+**Adapt（W7决定）**：周一主动恢复，三次Easy条件性11–14 km；无周末球类且恢复良好可13–15 km。周末长跑5–7 km（充分恢复可7–8 km）；高强度打球后缩短或取消。优先1次午间力量，另1次可选；Korean 1至少3次20分钟。
+
+**W1–W6 已复盘。** W4跑步已补录，W6周日Workout仍待同步；后续继续区分计划和实际完成，不把缺失当零。
 
 **每周复盘建议采用 Plan / Actual / Learn / Adapt 四段：**
 - **Plan:** 本周原计划的跑步次数、参考跑量、LDR、力量 A/B 与韩语课程目标。
@@ -226,7 +285,7 @@ W2原本安排三次Easy（周二3–4km、周四3–4km、周日5–7km），�
 - **Learn:** 身体状态、疲劳、足踝反应、影响训练的工作或家庭安排，以及一件值得记住的事。
 - **Adapt:** 下一周维持、加量还是减量，写出具体调整与原因。
 
-已记录 W1–W4；今后仅对确实取得的Workout或用户确认的行动填写「实际完成」，没有资料的项目标记未知。
+已记录 W1–W6；今后仅对确实取得的Workout或用户确认的行动填写「实际完成」，没有资料的项目标记未知。
 
 每周日按同一格式追加一个 `### WN · YYYY-MM-DD to YYYY-MM-DD`，再把该周实际执行内容存档在 Roadmap 下（可用一个W#三级标题），最后更新 `current_week` 和 `This Week`。
 
